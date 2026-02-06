@@ -1,0 +1,9 @@
+# Zig build artifacts
+zig-out/
+zig-cache/
+.zig-cache/
+
+# Common editor/OS files
+.DS_Store
+*.swp
+*~
